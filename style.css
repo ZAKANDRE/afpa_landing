@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #f2f2f2;
+}
+#header{
+    background-color: #fff !important;
+}
+.navbar__logo{
+    width: 115px;
+}
+.btn-primary{
+    background: #198754;
+    border: 1px solid#198754;
+}
+.btn-primary:hover{
+    background-color: #fff;
+    color: #000;
+    border: 1px solid#000;
+}
+.news__article{
+    text-align: justify;
+}
+.zoomBig{
+    transform: scale(1); 
+}
+
+.zoomSmall{
+    transform: scale(.8); 
+}
